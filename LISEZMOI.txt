@@ -2,7 +2,7 @@ Projet Rassed - Projet intégré 3 LBC BIS 3 - ESPRIT School of Business - 2026-
 
 1_Application     : le projet Android complet (ouvrir le dossier Rassed dans Android Studio).
                     GUIDE.md explique comment lancer l'application et donne les comptes de test.
-2_Documents       : PI_3LBCBIS3_Rassed.pdf = le rapport final (version Word à côté),
+2_Documents       : PI_3LBCBIS3_G1_Rassed.pdf = le rapport final (version Word à côté),
                     cahier des charges, backlog (Excel), fonctions prédéfinies (PDF).
 3_Diagrammes_UML  : Rassed.mdj = tous les diagrammes UML (ouvrir avec StarUML),
                     images = les diagrammes en PNG haute résolution, svg = les mêmes en SVG.

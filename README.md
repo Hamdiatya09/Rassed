@@ -8,7 +8,7 @@ Projet intégré — classe 3 LBC BIS 3 — ESPRIT School of Business — 2026-2
 | Dossier | Contenu |
 |---|---|
 | `1_Application/Rassed` | Projet Android Studio (voir `GUIDE.md`) |
-| `2_Documents` | Rapport (`PI_3LBCBIS3_Rassed.pdf`), cahier des charges, backlog |
+| `2_Documents` | Rapport (`PI_3LBCBIS3_G1_Rassed.pdf`), cahier des charges, backlog |
 | `3_Diagrammes_UML` | `Rassed.mdj` (StarUML), images PNG et SVG |
 | `4_Maquettes` | Captures des 21 écrans |
 | `5_Presentation` | Notes de la présentation |
