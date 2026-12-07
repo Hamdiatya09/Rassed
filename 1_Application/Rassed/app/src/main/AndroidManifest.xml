@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <application
+        android:allowBackup="true"
+        android:icon="@drawable/ic_launcher"
+        android:label="@string/app_name"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Rassed">
+
+        <!-- Page Login : premier écran -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity android:name=".Affectation" />
+        <activity android:name=".AjoutAvis" />
+        <activity android:name=".AjoutCoupure" />
+        <activity android:name=".AjoutSignalement" />
+        <activity android:name=".AjoutTechnicien" />
+        <activity android:name=".Coupures" />
+        <activity android:name=".DashboardAdmin" />
+        <activity android:name=".DashboardCitoyen" />
+        <activity android:name=".DashboardTechnicien" />
+        <activity android:name=".DetailSignalement" />
+        <activity android:name=".ListeTechniciens" />
+        <activity android:name=".MesInterventions" />
+        <activity android:name=".MesSignalements" />
+        <activity android:name=".Profil" />
+        <activity android:name=".SignUp" />
+        <activity android:name=".TableauDeBord" />
+        <activity android:name=".TousSignalements" />
+
+    </application>
+
+</manifest>

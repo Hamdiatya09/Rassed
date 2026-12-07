@@ -1,0 +1,152 @@
+Rassed - Notes de présentation (10 min)
+
+Lien : https://claude.ai/artifact/LJkrpZBByKFGYgE3EvwAa7
+(la page permet de télécharger la présentation en PDF ou PowerPoint)
+
+Plan (sommaire du prof) : 1 Introduction · 2 Contexte · 3 Scrum · 4 Étude préalable · 5 Sprint 0 · 6 Sprints · 7 Synthèse · 8 Conclusion
+Partage : Hamdi diapos 1-5, Skander 6-11, Ibrahim 12-15, Karim 16-20, Hamdi 21-23. Les diapos suivantes sont des annexes.
+
+--- Diapo 1 : Rassed ---
+[HAMDI · 0:00 · 15 s]
+Bonjour. Nous sommes l’équipe Rassed : Karim, Ibrahim, Skander et moi, Hamdi, de la classe 3 LBC BIS 3.
+Rassed veut dire « surveiller ». C’est une application Android pour signaler et suivre les problèmes d’eau, d’électricité et d’Internet.
+
+--- Diapo 2 : 10 minutes, 8 parties ---
+[HAMDI · 0:15 · 15 s]
+Notre présentation suit 8 parties. Je présente le contexte. Skander présente Scrum, l’étude préalable et le sprint 0. Ibrahim présente le sprint 1. Karim présente le sprint 2 et la synthèse. Je termine par la démonstration et la conclusion.
+
+--- Diapo 3 : Signaler une panne reste compliqué ---
+[HAMDI · 0:30 · 25 s]
+Le domaine : trois services publics, l’eau avec la SONEDE, l’électricité avec la STEG, et Internet avec les opérateurs.
+Quand il y a une panne, le citoyen ne sait pas toujours où la signaler, ni si quelqu’un s’en occupe.
+Notre question : comment signaler au même endroit, suivre la réparation et être informé des coupures ?
+
+--- Diapo 4 : Des solutions séparées par réseau ---
+[HAMDI · 0:55 · 25 s]
+Nous avons étudié les solutions qui existent. Chacune couvre un seul réseau, ou donne seulement de l’information.
+Aucune ne réunit les trois réseaux, l’affectation à un technicien, le suivi jusqu’à la réparation et les coupures.
+
+--- Diapo 5 : Rassed : une seule application, tout le parcours ---
+[HAMDI · 1:20 · 30 s]
+Notre solution : Rassed, une seule application pour tout le parcours.
+Un signalement passe toujours par 4 statuts : En attente, Affecté, En cours, Résolu.
+Trois acteurs : le citoyen signale, l’administrateur choisit le technicien, le technicien répare.
+→ « Skander va présenter notre méthode de travail. »
+
+--- Diapo 6 : Scrum : livrer une partie qui marche à chaque sprint ---
+[SKANDER · 1:50 · 30 s]
+Merci Hamdi. Nous avons utilisé Scrum : on travaille par sprints courts et on montre une version qui marche à la fin de chaque sprint.
+Je suis le Product Owner, Safa est la Scrum Master, et nous sommes 4 développeurs.
+Chaque sprint suit le même cycle : planning, réunions quotidiennes, revue et rétrospective. Nous suivons les tâches sur Trello.
+
+--- Diapo 7 : Trois acteurs, chacun son espace ---
+[SKANDER · 2:20 · 20 s]
+L’étude préalable commence par les acteurs.
+Le citoyen crée son compte. Le technicien ne peut pas s’inscrire : l’administrateur crée son compte. Et il n’y a qu’un seul administrateur.
+
+--- Diapo 8 : Besoins fonctionnels et non fonctionnels ---
+[SKANDER · 2:40 · 25 s]
+À gauche, ce que chaque acteur peut faire. À droite, la qualité attendue : sécurité par rôle, écrans simples, contrôle de saisie, données gardées sur le téléphone, et compatibilité avec Android 7 et plus.
+
+--- Diapo 9 : Diagramme global ---
+[SKANDER · 3:05 · 30 s]
+Voici le diagramme de cas d’utilisation global, fait avec StarUML.
+Les cas sont regroupés par acteur. Tous les cas de l’espace connecté incluent « S’authentifier ».
+Seuls « S’inscrire » et « Consulter les coupures générales » se font sans connexion. « Donner un avis » étend l’historique : seulement si le signalement est résolu.
+
+--- Diapo 10 : Extrait du product backlog et planning des sprints ---
+[SKANDER · 3:35 · 25 s]
+Voici un extrait du product backlog : chaque user story a une priorité, une estimation en points et des critères d’acceptation. Au total, 19 user stories et 108 points.
+Nous avons planifié deux sprints de deux semaines : le sprint 1 pour le parcours principal, le sprint 2 pour le suivi et le tableau de bord.
+
+--- Diapo 11 : Trois couches et une base SQLite de 4 tables ---
+[SKANDER · 4:00 · 15 s]
+L’architecture a trois couches : les écrans XML, les Activities qui contrôlent, et DatabaseHelper avec la base SQLite de quatre tables.
+→ « Ibrahim présente le sprint 1. »
+
+--- Diapo 12 : Objectif : du signalement jusqu’à « Résolu » ---
+[IBRAHIM · 4:15 · 25 s]
+Merci Skander. Le sprint 1 s’appelle RassedCore. Objectif : un signalement peut aller de sa création jusqu’à « Résolu ».
+Le sprint backlog contient ces 10 user stories, découpées en 40 tâches avec un responsable et une estimation.
+
+--- Diapo 13 : Cas raffinés et description textuelle ---
+[IBRAHIM · 4:40 · 30 s]
+Voici les cas d’utilisation raffinés du sprint 1. « Créer un signalement » inclut le type et la localisation, car ils sont obligatoires.
+À droite, la description textuelle de « Affecter un signalement » : précondition, scénario, exception et résultat : le statut passe à « Affecté ».
+
+--- Diapo 14 : Créer un signalement, puis l’affecter ---
+[IBRAHIM · 5:10 · 35 s]
+Un diagramme de séquence montre qui parle à qui, dans l’ordre : l’écran, l’Activity, DatabaseHelper et la base.
+À gauche, le signalement est enregistré « En attente » si les champs sont remplis : c’est le fragment alt.
+À droite, l’administrateur voit seulement les techniciens du bon type ; la gravité est facultative : c’est le fragment opt.
+
+--- Diapo 15 : Classes et cycle de vie ---
+[IBRAHIM · 5:45 · 30 s]
+Le diagramme de classes du sprint 1 : Citoyen, Technicien et Administrateur héritent de Utilisateur. Un signalement a 0 ou 1 technicien, et les énumérations fixent le type, la portée, la gravité et le statut.
+En bas, le cycle de vie obligatoire du signalement.
+→ « Karim présente le sprint 2. »
+
+--- Diapo 16 : Objectif : informer, évaluer, piloter ---
+[KARIM · 6:15 · 20 s]
+Merci Ibrahim. Le sprint 2 s’appelle RassedSuivi. Il ajoute trois choses : informer avec les coupures, évaluer avec l’avis du citoyen, et piloter avec le tableau de bord.
+Le sprint backlog contient 9 user stories et 36 tâches.
+
+--- Diapo 17 : Cas raffinés et description textuelle ---
+[KARIM · 6:35 · 30 s]
+Les cas raffinés du sprint 2. « Publier une coupure générale » inclut « Définir la zone concernée ».
+À droite, sa description textuelle : l’administrateur choisit le type et la zone, saisit les dates, et la coupure devient visible par tous les citoyens.
+
+--- Diapo 18 : Donner un avis, publier une coupure ---
+[KARIM · 7:05 · 30 s]
+À gauche, l’avis du citoyen : le fragment opt vérifie qu’il n’y a pas encore d’avis, et le fragment alt vérifie la note.
+À droite, la publication d’une coupure par l’administrateur.
+
+--- Diapo 19 : Toutes les classes du projet ---
+[KARIM · 7:35 · 25 s]
+La synthèse : le diagramme de classes global. Le sprint 2 ajoute CoupureGenerale, Avis et TableauDeBord.
+Les noms sont les mêmes partout : dans le code, la base et les diagrammes.
+
+--- Diapo 20 : 160 h de travail, 40 h prévues par semaine ---
+[KARIM · 8:00 · 15 s]
+Le burndown chart montre le reste à faire : 160 heures au départ, 0 à la fin de la semaine 4. Les 19 user stories sont terminées.
+→ « Hamdi va faire la démonstration. »
+
+--- Diapo 21 : Le parcours complet, en direct ---
+[HAMDI · 8:15 · 1 min 15]
+Je lance l’application. Sans compte, je consulte les coupures. Le citoyen crée un signalement Internet. L’administrateur l’affecte à Walid. Walid passe à « En cours » puis « Résolu ». Le citoyen donne un avis de 5 étoiles. Enfin, l’administrateur voit le tableau de bord.
+
+--- Diapo 22 : Bilan, difficultés et perspectives ---
+[HAMDI · 9:30 · 25 s]
+Pour conclure : l’application est complète et les 19 user stories sont livrées.
+Nos difficultés : la configuration au début, et le respect du temps de chaque tâche.
+Pour la suite : une base en ligne, une carte, des notifications, et un lien avec les services publics. Merci.
+
+--- Diapo 23 : Merci ---
+[TOUS · 9:55]
+Merci pour votre attention. Nous sommes prêts pour vos questions.
+
+--- Diapo 24 : Détails pour les questions ---
+[ANNEXE · questions]
+Slides de secours. On ne les présente pas : on les ouvre seulement si le prof pose une question sur un détail.
+
+--- Diapo 25 : Les règles que tous les diagrammes respectent ---
+[ANNEXE · si question sur les règles · Skander]
+Les règles de gestion, et les points que nous avons précisés nous-mêmes : la gravité est donnée par l’administrateur ; le temps moyen va de « En cours » à « Résolu » ; le meilleur technicien = le plus de résolus sur 7 jours ; un seul avis par signalement.
+
+--- Diapo 26 : Les écrans du sprint 1 ---
+[ANNEXE · si question]
+Voici les vrais écrans du sprint 1 : la connexion, l’accueil du citoyen, le formulaire, l’affectation, et le détail pour le technicien avec le bouton « Marquer comme résolu ».
+→ « Karim présente le sprint 2. »
+
+--- Diapo 27 : Connexion et traitement par le technicien ---
+[ANNEXE · si question sur la connexion · Ibrahim]
+Inscription et connexion, avec les erreurs dans des fragments « alt » : champ vide, e-mail déjà utilisé, compte inconnu. À droite, le technicien commence l’intervention.
+
+--- Diapo 28 : Quatre indicateurs pour l’administrateur ---
+[ANNEXE · si question]
+Le tableau de bord donne 4 chiffres à l’administrateur : le nombre de pannes résolues, les zones qui ont le plus de pannes, le temps moyen de réparation, et le meilleur technicien de la semaine.
+Le diagramme montre que chaque chiffre est calculé par une requête SQL dans la base. À droite, l’écran réel.
+
+--- Diapo 29 : Les écrans du sprint 2 ---
+[ANNEXE · si question sur l’interface · Karim]
+Écrans du sprint 2 : coupures générales, suivi du citoyen, avis, accueil de l’administrateur.

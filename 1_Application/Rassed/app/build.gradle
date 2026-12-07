@@ -1,0 +1,35 @@
+// Fichier Gradle du module app : API et dépendances (voir TP1)
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'com.example.rassed'
+    compileSdk 36
+
+    defaultConfig {
+        applicationId "com.example.rassed"
+        minSdk 24
+        targetSdk 36
+        versionCode 1
+        versionName "1.0"
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_11
+        targetCompatibility JavaVersion.VERSION_11
+    }
+}
+
+dependencies {
+    // AppCompat : AppCompatActivity et AppCompatButton
+    implementation 'androidx.appcompat:appcompat:1.7.1'
+    // Une seule version de Kotlin (évite l'erreur « Duplicate class kotlin... »)
+    implementation platform('org.jetbrains.kotlin:kotlin-bom:1.8.22')
+}

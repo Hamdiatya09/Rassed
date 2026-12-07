@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Icône de l'application : trois gouttes de couleur (eau, électricité, Internet) -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp" android:height="48dp"
+    android:viewportWidth="48" android:viewportHeight="48">
+    <path android:fillColor="#1E3A8A" android:pathData="M24,2A22,22 0,1 1,24 46A22,22 0,1 1,24 2Z"/>
+    <path android:fillColor="#0EA5E9" android:pathData="M14,26a4,4 0,1 1,8 0a4,4 0,1 1,-8 0z"/>
+    <path android:fillColor="#F59E0B" android:pathData="M20,18a4,4 0,1 1,8 0a4,4 0,1 1,-8 0z"/>
+    <path android:fillColor="#8B5CF6" android:pathData="M26,26a4,4 0,1 1,8 0a4,4 0,1 1,-8 0z"/>
+</vector>

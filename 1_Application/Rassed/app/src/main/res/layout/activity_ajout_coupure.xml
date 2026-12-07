@@ -1,0 +1,206 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Publier une coupure générale -->
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/fond">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/entete"
+            android:orientation="vertical"
+            android:paddingLeft="24dp"
+            android:paddingTop="28dp"
+            android:paddingRight="24dp"
+            android:paddingBottom="30dp">
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/btnretour"
+                android:layout_width="wrap_content"
+                android:layout_height="40dp"
+                android:layout_marginBottom="16dp"
+                android:background="@drawable/btnretour"
+                android:paddingLeft="16dp"
+                android:paddingRight="18dp"
+                android:text="←  Retour"
+                android:textAllCaps="false"
+                android:textColor="@color/blanc"
+                android:textSize="14sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:letterSpacing="0.2"
+                android:text="RASSED"
+                android:textColor="@color/entete_texte"
+                android:textSize="12sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:text="Publier une coupure"
+                android:textColor="@color/blanc"
+                android:textSize="26sp"
+                android:textStyle="bold" />
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:text="Informez les citoyens de la zone concernée"
+                android:textColor="@color/entete_texte"
+                android:textSize="14sp" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="20dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="18dp"
+                android:letterSpacing="0.08"
+                android:text="TYPE"
+                android:textColor="@color/gris"
+                android:textSize="12sp"
+                android:textStyle="bold" />
+            <RadioGroup
+                android:id="@+id/groupreseau"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:orientation="horizontal">
+                <RadioButton
+                    android:id="@+id/radioeau"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginEnd="8dp"
+                    android:background="@drawable/chip"
+                    android:button="@null"
+                    android:paddingLeft="16dp"
+                    android:paddingTop="9dp"
+                    android:paddingRight="16dp"
+                    android:paddingBottom="9dp"
+                    android:text="💧 Eau"
+                    android:textColor="@color/chip_texte"
+                    android:textSize="14sp" />
+                <RadioButton
+                    android:id="@+id/radioelec"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginEnd="8dp"
+                    android:background="@drawable/chip"
+                    android:button="@null"
+                    android:paddingLeft="16dp"
+                    android:paddingTop="9dp"
+                    android:paddingRight="16dp"
+                    android:paddingBottom="9dp"
+                    android:text="⚡️ Électricité"
+                    android:textColor="@color/chip_texte"
+                    android:textSize="14sp" />
+                <RadioButton
+                    android:id="@+id/radionet"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginEnd="8dp"
+                    android:background="@drawable/chip"
+                    android:button="@null"
+                    android:paddingLeft="16dp"
+                    android:paddingTop="9dp"
+                    android:paddingRight="16dp"
+                    android:paddingBottom="9dp"
+                    android:text="🌐 Internet"
+                    android:textColor="@color/chip_texte"
+                    android:textSize="14sp" />
+            </RadioGroup>
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="18dp"
+                android:letterSpacing="0.08"
+                android:text="ZONE CONCERNÉE"
+                android:textColor="@color/gris"
+                android:textSize="12sp"
+                android:textStyle="bold" />
+            <EditText
+                android:id="@+id/editzone"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:background="@drawable/inputstyle"
+                android:hint="Zone"
+                android:inputType="text"
+                android:padding="16dp"
+                android:textColor="@color/texte"
+                android:textColorHint="@color/gris_clair"
+                android:textSize="15sp" />
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="18dp"
+                android:letterSpacing="0.08"
+                android:text="DÉTAILS"
+                android:textColor="@color/gris"
+                android:textSize="12sp"
+                android:textStyle="bold" />
+            <EditText
+                android:id="@+id/editdescription"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:background="@drawable/inputstyle"
+                android:hint="Description"
+                android:inputType="text"
+                android:padding="16dp"
+                android:textColor="@color/texte"
+                android:textColorHint="@color/gris_clair"
+                android:textSize="15sp" />
+            <EditText
+                android:id="@+id/editdebut"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:background="@drawable/inputstyle"
+                android:hint="Début (ex : 05/12/2026 08:00)"
+                android:inputType="text"
+                android:padding="16dp"
+                android:textColor="@color/texte"
+                android:textColorHint="@color/gris_clair"
+                android:textSize="15sp" />
+            <EditText
+                android:id="@+id/editfin"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:background="@drawable/inputstyle"
+                android:hint="Fin prévue (ex : 05/12/2026 16:00)"
+                android:inputType="text"
+                android:padding="16dp"
+                android:textColor="@color/texte"
+                android:textColorHint="@color/gris_clair"
+                android:textSize="15sp" />
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/btnpublier"
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:layout_marginTop="22dp"
+                android:background="@drawable/btnstyle"
+                android:text="Publier"
+                android:textAllCaps="false"
+                android:textColor="@color/blanc"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

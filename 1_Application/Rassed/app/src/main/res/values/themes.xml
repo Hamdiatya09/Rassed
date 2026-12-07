@@ -1,0 +1,11 @@
+<resources>
+    <style name="Theme.Rassed" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="colorPrimary">@color/principal</item>
+        <item name="colorPrimaryDark">@color/principal_fonce</item>
+        <item name="colorAccent">@color/principal</item>
+        <item name="android:windowBackground">@color/fond</item>
+        <!-- Barre d'état bleu foncé avec des icônes claires -->
+        <item name="android:statusBarColor">@color/principal_fonce</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+</resources>
