@@ -36,7 +36,7 @@ Trois acteurs : le citoyen signale, l’administrateur choisit le technicien, le
 --- Diapo 6 : Scrum : livrer une partie qui marche à chaque sprint ---
 [SKANDER · 1:50 · 30 s]
 Merci Hamdi. Nous avons utilisé Scrum : on travaille par sprints courts et on montre une version qui marche à la fin de chaque sprint.
-Je suis le Product Owner, Safa est la Scrum Master, et nous sommes 4 développeurs.
+Notre Product Owner est M. Ahmed Ben Mansour, notre encadrant : il définit et valide les besoins. Safa est la Scrum Master, et nous sommes 4 développeurs.
 Chaque sprint suit le même cycle : planning, réunions quotidiennes, revue et rétrospective. Nous suivons les tâches sur Trello.
 
 --- Diapo 7 : Trois acteurs, chacun son espace ---

@@ -3,7 +3,7 @@
 Application Android (Java, SQLite) pour signaler et suivre les problèmes d'eau, d'électricité et d'Internet.
 Projet intégré — classe 3 LBC BIS 3 — ESPRIT School of Business — 2026-2027.
 
-**Équipe :** Mohamed Hamdi Atya, Ibrahim Khalil Achek, Skander Ben Amara (Product Owner), Karim Ben Amor. Scrum Master : Safa Hachani.
+**Équipe :** Mohamed Hamdi Atya, Ibrahim Khalil Achek, Skander Ben Amara, Karim Ben Amor. Product Owner : M. Ahmed Ben Mansour (encadrant). Scrum Master : Safa Hachani.
 
 | Dossier | Contenu |
 |---|---|
