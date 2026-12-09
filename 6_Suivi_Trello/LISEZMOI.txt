@@ -1,4 +1,4 @@
-Tableau Trello du projet Rassed : https://trello.com/b/VC0W2Mws
+Tableau Trello du projet Rassed : https://trello.com/invite/b/6b1710daa582357c8de1f754/ATTIb16bf64934a6850bbaae26062f8a877a4F8837D7/rassed-projet-integre-3-lbc-bis-3-groupe-1
 
 Capture_tableau_Trello.png : capture du tableau (figure 1.1 du rapport).
 Cartes_tableau_Trello.csv  : toutes les cartes du tableau (s'ouvre avec Excel) :
