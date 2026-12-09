@@ -1,0 +1,6 @@
+Tableau Trello du projet Rassed : https://trello.com/b/VC0W2Mws
+
+Capture_tableau_Trello.png : capture du tableau (figure 1.1 du rapport).
+Cartes_tableau_Trello.csv  : toutes les cartes du tableau (s'ouvre avec Excel) :
+                             19 user stories du product backlog et 76 tâches des 2 sprints,
+                             avec l'étiquette du sprint, le responsable et l'estimation.

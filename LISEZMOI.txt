@@ -8,3 +8,4 @@ Projet Rassed - Projet intégré 3 LBC BIS 3 - ESPRIT School of Business - 2026-
                     images = les diagrammes en PNG haute résolution, svg = les mêmes en SVG.
 4_Maquettes       : captures des 21 écrans et un aperçu de tous les écrans.
 5_Presentation    : lien de la présentation et notes de chaque diapo (10 min, 4 orateurs).
+6_Suivi_Trello    : capture et liste des cartes du tableau Trello (lien dans LISEZMOI).
